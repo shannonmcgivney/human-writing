@@ -26,6 +26,6 @@ cp -R human-writing/skills/human ~/.claude/skills/
 
 ## Make it sound like you
 
-The voice section is written for Shannon McGivney. Swap it for your own: a few lines about how you talk, phrases you use, and what you never say. The list of AI tells works for anyone as it is.
+The skill comes with a plain default voice: warm, direct and specific. To make it yours, add a `VOICE.md` file next to `SKILL.md` with a few lines about how you talk, phrases you use and what you never say. The skill uses it in place of the default. The list of AI tells works for anyone as it is.
 
 A note on honesty: AI detectors are unreliable, so this skill doesn't promise a "0% AI" score. It aims for writing that's specific and sounds like a real person, and it never invents stories, quotes or results to get there.

@@ -3,7 +3,7 @@
 
 Usage: check.py FILE      or      cat draft.txt | check.py
 Exit code 0 when clean, 1 when anything was flagged.
-Patterns follow Wikipedia:Signs of AI writing (read 2 Nov 2026) plus Shannon's own list.
+Patterns follow Wikipedia:Signs of AI writing (read 2 Nov 2026) plus tells spotted in everyday use.
 """
 import re
 import sys

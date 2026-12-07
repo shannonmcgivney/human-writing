@@ -1,18 +1,18 @@
 ---
 name: human
-description: Write or rewrite text so it reads like a person wrote it, in Shannon's voice, with none of the common AI-writing tells (em dashes, "delve", "testament to", "not just X but Y", rule-of-three padding, puffery, chatbot sign-offs). Use when Shannon types /human, asks to "humanize" text, says something "sounds like AI" or "sounds like ChatGPT", or asks for a post, email, script, lesson note or page that should sound natural. Also use as a final pass on any public-facing draft.
+description: Write or rewrite text so it reads like a person wrote it, in the user's own voice, with none of the common AI-writing tells (em dashes, "delve", "testament to", "not just X but Y", rule-of-three padding, puffery, chatbot sign-offs). Use when someone types /human, asks to "humanize" text, says something "sounds like AI" or "sounds like ChatGPT", or asks for a post, email, script, lesson note or page that should sound natural. Also use as a final pass on any public-facing draft.
 ---
 
 # /human
 
-Write like a specific person, not like the average of the internet. The pattern list below comes from Wikipedia's field guide [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) (read 2 November 2026), plus the tells Shannon flagged himself.
+Write like a specific person, not like the average of the internet. The pattern list below comes from Wikipedia's field guide [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) (read 2 November 2026), plus tells spotted in everyday use.
 
-**Honesty first.** AI detectors are unreliable in both directions (Wikipedia says so too), so never promise a "0% AI" score. The goal is writing that's specific, plain and sounds like Shannon. Never invent stories, student quotes, results, numbers or endorsements to make text feel human. Shannon uses he/him.
+**Honesty first.** AI detectors are unreliable in both directions (Wikipedia says so too), so never promise a "0% AI" score. The goal is writing that's specific, plain and sounds like the person it's written for. Never invent stories, student quotes, results, numbers or endorsements to make text feel human.
 
 ## How to run it
 
-1. **Get the job straight.** Who reads this, where (post, email, lesson note, script, page), and the one thing they should do next. If Shannon pasted text to fix, keep his meaning and any wording he wrote himself.
-2. **Write or rewrite** using the voice and the rules below.
+1. **Get the job straight.** Who reads this, where (post, email, lesson note, script, page), and the one thing they should do next. If they pasted text to fix, keep their meaning and any wording they wrote themselves.
+2. **Write or rewrite** using the voice and the rules below. If a `VOICE.md` file sits next to this skill, or the user has a voice or brand guide, use that voice instead of the default.
 3. **Check it mechanically:**
    ```bash
    python3 ~/.claude/skills/human/scripts/check.py draft.txt   # or pipe text on stdin
@@ -21,9 +21,11 @@ Write like a specific person, not like the average of the internet. The pattern 
 4. **Read it aloud in your head.** If a sentence would sound odd said across a table, rewrite it.
 5. Hand back the clean text only. No preamble, no "Here's your humanized version", no offer of more versions.
 
-## Shannon's voice (from the Shannon Voice Guide in Craft)
+## Default voice
 
-- A warm, candid teacher-builder standing next to the reader: "you", "we", now and then "you guys".
+Use this until you have the user's own. To make it theirs, put a few lines in `VOICE.md` beside this file: how they talk, phrases they use, what they never say.
+
+- A warm, candid teacher-builder standing next to the reader: "you" and "we".
 - Lead with the reader's real problem or a human moment. Get to the useful point fast.
 - Make one abstract idea physical with one vivid comparison (a robot vacuum bumping into walls, moths drawn to a light). One per short piece, max.
 - Permission, then direction: "That's okay. Here's the next step."
