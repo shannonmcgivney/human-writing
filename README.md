@@ -4,6 +4,8 @@ Paste a draft and type `/human`. Claude rewrites it so it sounds like a person w
 
 **[⬇️ Download human.zip](https://github.com/shannonmcgivney/human-writing/releases/latest/download/human.zip)**
 
+Use this link, not GitHub's green Code button, which zips the whole repo instead of just the skill.
+
 ## What's inside
 
 - `skills/human/SKILL.md`: the voice rules and a list of AI tells to avoid, based on Wikipedia's field guide [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing).
